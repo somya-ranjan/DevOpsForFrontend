@@ -1,8 +1,14 @@
 name: "#34 Deploy React App to AWS EC2 with Nginx"
 on:
-  push:
-    branches:
-      - main
+  # push:
+  #   branches:
+  #     - main
+  workflow_dispatch:
+    inputs:
+      branch:
+        description: "Branch to deploy"
+        required: true
+        default: "main"
 
 jobs:
   code-check:

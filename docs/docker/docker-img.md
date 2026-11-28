@@ -108,7 +108,7 @@ docker run --rm -p 3000:3000 node-app:1.0
 ## Important Commands For Docker Images
 
 - `docker image build -t <image-name>:<tag> <dockerfile path>`: Build an image from a Dockerfile.
-- `docker images ls`: List all local images.
+- `docker image ls`: List all local images.
 - `docker image inspect <image-name>`: View detailed information about an image.
 - `docker image rm <image-name>`: Remove an image from the local system.
 - `docker image pull <image-name>:<tag>`: Download an image from a registry.

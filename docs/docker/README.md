@@ -48,6 +48,10 @@ A container packages an application with the dependencies it needs. This makes t
 
 [./docker-hub.md](./docker-hub.md)
 
+## Docker With Ec2
+
+[./deploy-react-app-aws-ec2-with-docker.md](./deploy-react-app-aws-ec2-with-docker.md)
+
 ## Important Docker Commands
 
 - `docker system prune -a`: Remove all unused images, containers, and networks.

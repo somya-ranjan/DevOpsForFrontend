@@ -21,3 +21,5 @@
 ## Deploying Node.js Application on EC2 [./Nodejs.md](./Nodejs.md)
 
 ## Deploying Static Website on EC2 [./StaticWebsite.md](./StaticWebsite.md)
+
+## Deploying React App on EC2 with Docker [./deploy-react-app-aws-ec2-with-docker.md](./deploy-react-app-aws-ec2-with-docker.md)

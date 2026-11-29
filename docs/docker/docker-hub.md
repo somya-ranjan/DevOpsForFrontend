@@ -74,6 +74,13 @@ Upload the image to your Docker Hub repository:
 docker push <your-username>/react-app:1.0
 ```
 
+> [!TIP]
+> **Build for Multiple Architectures (`docker buildx`):**
+> If you are on an Apple Silicon Mac (`arm64`) building for an Intel/AMD cloud server (`amd64`), build and push in one command using `buildx`:
+> ```bash
+> docker buildx build --platform linux/amd64 -t <your-username>/react-app:1.0 --push .
+> ```
+
 Once uploaded, you can visit [hub.docker.com](https://hub.docker.com) and see your repository listed!
 
 ---

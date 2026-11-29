@@ -41,17 +41,26 @@ Each topic links to its related guide (`.md`) or GitHub Actions workflow (`.yml`
 | Create an EC2 instance           | [EC2 setup](./docs/aws/EC2.md)                                                                                                                   |
 | Connect to EC2 with SSH          | [SSH key guide](./docs/aws/Local%20Terminal%20Using%20SSH%20Key%20Pair.md)                                                                       |
 | Install and configure Nginx      | [Nginx guide](./docs/aws/Nginx.md)                                                                                                               |
-| Host a static website on EC2     | [Static website guide](./docs/aws/StaticWebsite.md)                                                                                              |
-| Run the Node.js API on EC2       | [Node.js guide](./docs/aws/Nodejs.md)                                                                                                            |
-| Give GitHub Actions access to S3 | [S3 permissions guide](./docs/aws/S3.md), [S3 deployment workflow](./.github/workflows/%2326-deploy-website-to-AWS%20S3-with-gitHub-actions.yml) |
+| Host a static website on EC2             | [Static website guide](./docs/aws/StaticWebsite.md)                                                                                              |
+| Run the Node.js API on EC2               | [Node.js guide](./docs/aws/Nodejs.md)                                                                                                            |
+| Deploy React app with Docker on EC2      | [React with Docker on EC2](./docs/docker/deploy-react-app-aws-ec2-with-docker.md)                                                                 |
+| Deploy Node.js API with Docker on EC2    | [Node.js with Docker on EC2](./docs/docker/deploy-nodejs-app-aws-ec2-with-docker.md)                                                               |
+| Give GitHub Actions access to S3         | [S3 permissions guide](./docs/aws/S3.md), [S3 deployment workflow](./.github/workflows/%2326-deploy-website-to-AWS%20S3-with-gitHub-actions.yml) |
 
 ### Docker
 
-| Topic                        | Related guide or file                                                  |
-| ---------------------------- | ---------------------------------------------------------------------- |
-| Docker basics                | [Docker guide](./docs/docker/README.md)                                |
-| Build and use Docker images  | [Image guide](./docs/docker/docker-img.md), [Dockerfile](./dockerfile) |
-| Create and manage containers | [Container guide](./docs/docker/docker-container.md)                   |
+| Topic                                    | Related guide or file                                                                 |
+| ---------------------------------------- | ------------------------------------------------------------------------------------- |
+| Docker basics                            | [Docker guide](./docs/docker/README.md)                                               |
+| Build and use Docker images              | [Image guide](./docs/docker/docker-img.md), [Dockerfile](./dockerfile)                |
+| Create and manage containers             | [Container guide](./docs/docker/docker-container.md)                                  |
+| Live code reloading with Bind Mounts     | [Bind mount guide](./docs/docker/bind-mount.md)                                       |
+| Persistent storage with Docker Volumes   | [Volume guide](./docs/docker/docker-volume.md)                                        |
+| Multi-container orchestration with Compose | [Docker Compose guide](./docs/docker/docker-compose.md)                               |
+| Store & share images on Docker Hub       | [Docker Hub guide](./docs/docker/docker-hub.md)                                       |
+| Containerize Node.js backend apps        | [Docker with Node.js](./docs/docker/docker-with-nodejs.md)                             |
+| Deploy React app to EC2 with Docker      | [Deploy React with Docker on EC2](./docs/docker/deploy-react-app-aws-ec2-with-docker.md) |
+| Deploy Node.js API to EC2 with Docker    | [Deploy Node.js with Docker on EC2](./docs/docker/deploy-nodejs-app-aws-ec2-with-docker.md) |
 
 ## Useful Commands
 

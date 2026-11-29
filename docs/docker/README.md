@@ -44,6 +44,10 @@ A container packages an application with the dependencies it needs. This makes t
 
 [./docker-compose.md](./docker-compose.md)
 
+## Docker Hub
+
+[./docker-hub.md](./docker-hub.md)
+
 ## Important Docker Commands
 
 - `docker system prune -a`: Remove all unused images, containers, and networks.

@@ -48,13 +48,17 @@ A container packages an application with the dependencies it needs. This makes t
 
 [./docker-hub.md](./docker-hub.md)
 
-## Docker With Ec2
+## Docker With Ec2 React App
 
 [./deploy-react-app-aws-ec2-with-docker.md](./deploy-react-app-aws-ec2-with-docker.md)
 
 ## Docker With Node.js
 
 [./docker-with-nodejs.md](./docker-with-nodejs.md)
+
+## Docker With Ec2 Node.js App
+
+[./deploy-nodejs-app-aws-ec2-with-docker.md](./deploy-nodejs-app-aws-ec2-with-docker.md)
 
 ## Important Docker Commands
 

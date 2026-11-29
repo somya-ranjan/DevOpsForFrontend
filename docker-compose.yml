@@ -1,0 +1,21 @@
+services:
+  # 1. Frontend Web App
+  frontend:
+    build: .
+    ports:
+      - "4500:3000"
+    volumes:
+      - .:/app
+      - /app/node_modules
+    depends_on:
+      - backend
+
+  # 2. Backend API
+  backend:
+    image: node:18
+    working_dir: /api
+    ports:
+      - "5000:4500"
+    volumes:
+      - ./api:/api
+    command: node index.cjs
